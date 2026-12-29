@@ -3,7 +3,7 @@ import io
 import json
 import sys
 from PIL import Image
-from xgc2_xrpc import Runtime
+from xgc_xrpc import Runtime
 from ros_image_rtp_adapter.control_socket import SourceControlServer, SourceDescription, SnapshotCapture
 
 path, port = sys.argv[1], int(sys.argv[2])
@@ -35,10 +35,10 @@ def capture(include_rgb, require_fresh):
 
 def configure(value):
     if active:
-        from xgc2_xrpc import Fault
+        from xgc_xrpc import Fault
         raise Fault("conflict", "source configuration requires idle")
     if set(value) - set(configuration):
-        from xgc2_xrpc import Fault
+        from xgc_xrpc import Fault
         raise Fault("conflict", "unsupported fields require restart")
     configuration.update(value)
 

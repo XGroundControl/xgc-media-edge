@@ -18,8 +18,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	xrpc "github.com/XGC-Team/xgc2-xrpc/go"
-	"github.com/XGC-Team/xgc2-xrpc/go/httpx"
+	xrpc "github.com/XGroundControl/xgc-xrpc/go"
+	"github.com/XGroundControl/xgc-xrpc/go/httpx"
 )
 
 func TestCaptureCommandSavesSameFrameAndReleasesNativeRetention(t *testing.T) {

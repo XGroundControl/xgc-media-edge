@@ -25,7 +25,7 @@ import (
 	"syscall"
 	"time"
 
-	xrpc "github.com/XGC-Team/xgc2-xrpc/go"
+	xrpc "github.com/XGroundControl/xgc-xrpc/go"
 )
 
 const (

@@ -105,7 +105,8 @@ grep -q '^  - /usr/bin/xgc-media-edge$' .xgc2/product.yml
 grep -q '^  - /usr/lib/xgc-media-edge/mediamtx$' .xgc2/product.yml
 grep -q '^Depends: ca-certificates, python3$' .xgc2/scripts/build_deb.sh
 grep -q '^module github.com/XGroundControl/xgc-media-edge$' go.mod
-grep -Eq '^replace [^ ]+ => github.com/XGroundControl/xgc-xrpc/go v0\.0\.0-[0-9]{14}-[0-9a-f]{12}$' go.mod
+grep -Eq '^[[:space:]]+github\.com/XGroundControl/xgc-xrpc/go v0\.0\.0-[0-9]{14}-[0-9a-f]{12}$' go.mod
+! grep -Eq 'XGC-Team|xgc2[-_]xrpc|^replace ' go.mod
 grep -Fq 'LicenseRef-XGC-NonCommercial-1.0' THIRD_PARTY_NOTICES.md
 grep -Fq 'Copyright (c) Meta Platforms' internal/mediaedge/player/player.js
 grep -Fq 'LicenseRef-XGC-NonCommercial-1.0' internal/mediaedge/player/player.css

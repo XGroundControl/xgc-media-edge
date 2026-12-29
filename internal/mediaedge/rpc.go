@@ -10,9 +10,9 @@ import (
 	"net/textproto"
 	"strings"
 
-	xrpc "github.com/XGC-Team/xgc2-xrpc/go"
-	"github.com/XGC-Team/xgc2-xrpc/go/httpx"
-	unixlease "github.com/XGC-Team/xgc2-xrpc/go/unix"
+	xrpc "github.com/XGroundControl/xgc-xrpc/go"
+	"github.com/XGroundControl/xgc-xrpc/go/httpx"
+	unixlease "github.com/XGroundControl/xgc-xrpc/go/unix"
 )
 
 func (server *MediaMTXServer) startRPC() error {

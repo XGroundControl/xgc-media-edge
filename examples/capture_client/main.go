@@ -16,8 +16,8 @@ import (
 	"strconv"
 	"time"
 
-	xrpc "github.com/XGC-Team/xgc2-xrpc/go"
-	"github.com/XGC-Team/xgc2-xrpc/go/httpx"
+	xrpc "github.com/XGroundControl/xgc-xrpc/go"
+	"github.com/XGroundControl/xgc-xrpc/go/httpx"
 )
 
 const maxJPEG = 32 << 20

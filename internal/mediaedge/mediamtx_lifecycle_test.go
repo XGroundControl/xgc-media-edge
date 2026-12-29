@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	xrpc "github.com/XGC-Team/xgc2-xrpc/go"
 	mtx "github.com/XGroundControl/xgc-media-edge/internal/mediamtx"
+	xrpc "github.com/XGroundControl/xgc-xrpc/go"
 )
 
 // The probe uses actual Unix transactions. Dropping a reply models an

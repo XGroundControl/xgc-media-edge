@@ -6,7 +6,7 @@ package mediaedge
 import (
 	"errors"
 	"fmt"
-	"github.com/XGC-Team/xgc2-xrpc/go/httpx"
+	"github.com/XGroundControl/xgc-xrpc/go/httpx"
 	"math"
 	"net"
 	"net/url"

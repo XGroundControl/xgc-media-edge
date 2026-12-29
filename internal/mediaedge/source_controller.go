@@ -3,7 +3,7 @@ package mediaedge
 import (
 	"context"
 
-	xrpc "github.com/XGC-Team/xgc2-xrpc/go"
+	xrpc "github.com/XGroundControl/xgc-xrpc/go"
 )
 
 // sourceController is how media-edge drives one source: the camera-source

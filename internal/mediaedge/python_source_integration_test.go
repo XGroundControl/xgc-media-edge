@@ -17,8 +17,8 @@ import (
 	"testing"
 	"time"
 
-	xrpc "github.com/XGC-Team/xgc2-xrpc/go"
-	"github.com/XGC-Team/xgc2-xrpc/go/httpx"
+	xrpc "github.com/XGroundControl/xgc-xrpc/go"
+	"github.com/XGroundControl/xgc-xrpc/go/httpx"
 )
 
 func TestRealPythonSourceControlAndEdgeCapture(t *testing.T) {

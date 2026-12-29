@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	xrpc "github.com/XGC-Team/xgc2-xrpc/go"
+	xrpc "github.com/XGroundControl/xgc-xrpc/go"
 )
 
 var ErrSourceUnavailable = errors.New("camera source is unavailable")

@@ -5,7 +5,7 @@ import (
 	"embed"
 	"encoding/json"
 	"errors"
-	"github.com/XGC-Team/xgc2-xrpc/go/httpx"
+	"github.com/XGroundControl/xgc-xrpc/go/httpx"
 	"html/template"
 	"io"
 	"net"
