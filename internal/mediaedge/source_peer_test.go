@@ -3,6 +3,7 @@ package mediaedge
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"math/rand"
 	"net"
 	"net/http"
@@ -231,6 +232,28 @@ func TestCameraPeerConfirmsLostLeaseReceiptWithoutResending(t *testing.T) {
 	}
 	source.removeSession("viewer")
 	eventually(t, time.Second, func() bool { return camera.stops.Load() == 1 })
+}
+
+func TestCameraPeerSocketLossWinsOverCompletedAttempt(t *testing.T) {
+	edge, _, _, _ := cameraPeerServer(t)
+	peer := edge.sources["camera"].controller().(*cameraPeer)
+
+	// Place the socket event precisely between a successful attempt and its
+	// completion. With no remaining capture demand the worker can park here.
+	peer.observe(sourceControlResponse{}, nil)
+	peer.invalidate(true)
+	pending, err := peer.finishAttempt(nil)
+	if pending || !errors.Is(err, ErrSourceUnavailable) {
+		t.Fatalf("invalidated attempt: pending=%v error=%v", pending, err)
+	}
+	if status := edge.SourceStatuses()[0]; status.ControlHealthy || status.ControlError == "" {
+		t.Fatalf("socket loss was overwritten by the old response: %+v", status)
+	}
+	peer.mu.Lock()
+	defer peer.mu.Unlock()
+	if peer.connected || !peer.invalidated || !peer.socketChanged || !errors.Is(peer.lastError, ErrSourceUnavailable) {
+		t.Fatal("the attempt consumed the notification or reported a healthy transport")
+	}
 }
 
 func TestCameraPeerCaptureRecoversAfterSocketReplacement(t *testing.T) {

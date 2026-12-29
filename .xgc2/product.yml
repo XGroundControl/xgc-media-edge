@@ -19,10 +19,10 @@ ownership:
   - /usr/share/xgc2/process-definitions/xgc-media-edge.json
 release:
   apt_versions:
-    bionic: 0.7.0-9~bionic
-    focal: 0.7.0-9~focal
-    jammy: 0.7.0-9~jammy
-    noble: 0.7.0-9~noble
+    bionic: 0.7.0-10~bionic
+    focal: 0.7.0-10~focal
+    jammy: 0.7.0-10~jammy
+    noble: 0.7.0-10~noble
   ci_workflow: ci.yml
   ref: main
   repository: XGroundControl/xgc-media-edge
@@ -35,4 +35,4 @@ usage:
     sudo apt install xgc-media-edge
   notes: Select the sources and runtime directory before starting the process.
   smoke_test: xgc-media-edge --version
-version: 0.7.0-9
+version: 0.7.0-10

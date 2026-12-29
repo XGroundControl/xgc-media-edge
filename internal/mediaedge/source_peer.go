@@ -308,6 +308,28 @@ func (peer *cameraPeer) apply(ctx context.Context) error {
 	return nil
 }
 
+// The socket may disappear while a successful call or an idle lease check
+// is finishing. Decide the connection state and its error under the same lock.
+// Otherwise a nil result can mark a disconnected source healthy just as it parks.
+func (peer *cameraPeer) finishAttempt(err error) (pending bool, result error) {
+	peer.mu.Lock()
+	peer.cancelAttempt = nil
+	peer.validatingStop = false
+	if peer.invalidated && err == nil {
+		err = ErrSourceUnavailable
+	}
+	peer.connected = err == nil
+	peer.lastError = err
+	peer.notifyLocked()
+	pending = peer.desiredRevision != peer.appliedRevision
+	peer.mu.Unlock()
+
+	if err != nil {
+		peer.observe(sourceControlResponse{}, err)
+	}
+	return pending, err
+}
+
 func (peer *cameraPeer) run() {
 	ctx := peer.source.server.lifecycleContext
 	watcher, err := peer.source.server.watchSourceSockets()
@@ -373,20 +395,13 @@ func (peer *cameraPeer) run() {
 			err = peer.apply(attemptContext)
 		}
 		cancel()
-		peer.mu.Lock()
-		peer.cancelAttempt = nil
-		peer.validatingStop = false
-		peer.connected = err == nil && !peer.invalidated
-		peer.lastError = err
-		peer.notifyLocked()
-		connected = peer.connected
-		pending := peer.desiredRevision != peer.appliedRevision
-		peer.mu.Unlock()
+		var pending bool
+		pending, err = peer.finishAttempt(err)
 		if first {
 			close(peer.first)
 			first = false
 		}
-		if connected {
+		if err == nil {
 			backoff = 250 * time.Millisecond
 			lastLog, suppressed = time.Time{}, 0
 			if pending {
@@ -399,7 +414,6 @@ func (peer *cameraPeer) run() {
 			continue
 		}
 		peer.control.close()
-		peer.observe(sourceControlResponse{}, err)
 		peer.mu.Lock()
 		needed = peer.desiredActive || peer.callers > 0 || peer.desiredRevision != peer.appliedRevision ||
 			(peer.sentRevision == peer.desiredRevision && peer.sentInstance != "" && peer.sentInstance != peer.appliedInstance)
