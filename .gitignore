@@ -1,0 +1,10 @@
+/.ci/
+/.work/
+/build/
+/debs/
+/dist/
+/web/node_modules/
+/web/dist/
+/web/*.tsbuildinfo
+coverage.out
+/web/ui-tarballs/

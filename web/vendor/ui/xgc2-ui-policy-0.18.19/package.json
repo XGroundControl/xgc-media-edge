@@ -1,0 +1,24 @@
+{
+  "name": "@xgc2/ui-policy",
+  "version": "0.18.19",
+  "description": "Style validation for the Media Edge player",
+  "type": "module",
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "bin": {
+    "xgc2-style-policy": "./dist/cli.mjs"
+  },
+  "exports": {
+    ".": "./dist/contract.mjs",
+    "./ownership": "./dist/ownership.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@xgc2/ui-react": "0.18.19"
+  },
+  "license": "LicenseRef-XGC-NonCommercial-1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "xgc.interfaces.v1",
+  "owner": "xgc-media-edge",
+  "provides": [
+    {
+      "id": "media-edge.capture",
+      "major": 1,
+      "definition": "cmd/xgc-media-edge/main.go",
+      "test": ".xgc2/scripts/smoke_test_installed.sh",
+      "artifact": "xgc-media-edge"
+    }
+  ],
+  "consumes": []
+}

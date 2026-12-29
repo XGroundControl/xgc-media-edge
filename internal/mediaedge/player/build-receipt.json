@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "builder": "npm run build",
+  "source": [
+    {
+      "path": "web/notices/react.txt",
+      "sha256": "42a1b5552d962aeb566759dad25e6822ceac3f86a8cc057456c2347d57f1e977"
+    },
+    {
+      "path": "web/notices/ui.txt",
+      "sha256": "5b89d9d07132a9e66e5dae9a8232c41d451a4d3451720060543e6ef10e7448e4"
+    },
+    {
+      "path": "web/package-lock.json",
+      "sha256": "feb52d754feeaf053085811260636c8b2b4711500b17e7585b4b205c6b626796"
+    },
+    {
+      "path": "web/package.json",
+      "sha256": "5d5ea701bf817c63e081557ecdf5980bd133fb26c2a400cf36f9dbd2ed8cd718"
+    },
+    {
+      "path": "web/scripts/build-receipt.mjs",
+      "sha256": "8fd11151ea4c1c35ffd3ae91f324ae2059eea22ea49b80d9628f5c421f71d34f"
+    },
+    {
+      "path": "web/scripts/minify.mjs",
+      "sha256": "c304be754f70569b0e9065073a30a907cd80cc16765bc70eea99fba0acd71585"
+    },
+    {
+      "path": "web/scripts/pack_vendored_ui.mjs",
+      "sha256": "fca6013a1a57ac393ac3fa29e0b4b70d3bd4b919879c252f922681e0a4c4aa73"
+    },
+    {
+      "path": "web/scripts/prepare-ui.mjs",
+      "sha256": "df2afe8f40b86b522698b1687e8b12457e22a5d9c78a93a5bd95a1cefc960cf5"
+    },
+    {
+      "path": "web/src/main.tsx",
+      "sha256": "d763d79cf6d3c1d9bdc16edfc0988a524df0d59c78ea83264eb89237298d27f9"
+    },
+    {
+      "path": "web/src/styles.css",
+      "sha256": "c9977257bdb7b310037c527aa597a8b2c914d5f7892907ec0fee82784bcd334c"
+    },
+    {
+      "path": "web/tsconfig.json",
+      "sha256": "cc32a3c2be133425d30e112e3dc863c9dbe1ecbbdd81123abf6d6a0300a8ae5c"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-policy-0.18.19/LICENSE",
+      "sha256": "8ef0acc5959c711a21a16006d3d2d4a5bd6a99ef738a511087cbb67c9fef90e2"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-policy-0.18.19/dist/cli.mjs",
+      "sha256": "fd96c7fc1d99b414f4a413cf99cbbd3c8840974d15d00cf87a28e337b193448d"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-policy-0.18.19/dist/contract.mjs",
+      "sha256": "a9163a6b2c0f24e720ab8000359a9e94154719e5142cc3c407f24901814dbec4"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-policy-0.18.19/dist/ownership.mjs",
+      "sha256": "69f0457d7b57948a56dd1d6d96260b47c3768eece40a9f8e9588632539d38dc4"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-policy-0.18.19/package.json",
+      "sha256": "5a56418da391f73cccea0e9cbda8fc612b993eb9052ad54a1f1f8b9bb17122b2"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/LICENSE",
+      "sha256": "8ef0acc5959c711a21a16006d3d2d4a5bd6a99ef738a511087cbb67c9fef90e2"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/index.js",
+      "sha256": "d4afeef4bcfff93ad8ac31b32fbb937afdc17a9562b7cdf13efa06e327091bf7"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/styles.css",
+      "sha256": "5b2e9ceb1e0790baa0992040861868094760739982b8df8bda5d553b82b6624b"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/types/components/AppShell.d.ts",
+      "sha256": "6a0833cc1a5bd2215b15c0362a3ec7bad675d7a2a8a53109e58d402794cc6300"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/types/components/Button.d.ts",
+      "sha256": "8b5fec0286fa8910c505d217790a5a41e57af83b90323cd2de817214ec2c7aac"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/types/components/FormControls.d.ts",
+      "sha256": "922e07ab07f5101f78b58373c445399315364a8649309ca76e99abce1b7101ce"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/types/components/Panel.d.ts",
+      "sha256": "683cfd6537d1ed85f9ee443c58ae14d460cb2f23f06384aa678d9f17bae2f225"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/types/components/ProductBrand.d.ts",
+      "sha256": "7df35d7ee33da848a410f8b9154ba63e40c90633bd3cef5178515a07eb09223b"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/types/components/StatusText.d.ts",
+      "sha256": "f7065028590d6da4df761ea86db06e08467b48373dbd12024432acd164c6c502"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/types/hooks/useSkin.d.ts",
+      "sha256": "0488f2d95da58894d4e6293ab5e93543a833d4c54cc3f6478254f9be6ca94bca"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/dist/types/index.d.ts",
+      "sha256": "beaadf4b77ca8c0012a8180c5e84ca62479acee38edb341beced1ef6939dc86d"
+    },
+    {
+      "path": "web/vendor/ui/xgc2-ui-react-0.18.19/package.json",
+      "sha256": "f4de1c59698375320b1e416e8e46a0194aafb0f10d5cda62e1543dc894939fb2"
+    },
+    {
+      "path": "web/vite.config.ts",
+      "sha256": "318597079b484e234448611a51a34dd720141613690cbc7b6fb64cecdc907f4f"
+    }
+  ],
+  "dependencies": {
+    "@xgc2/ui-react": {
+      "specifier": "file:ui-tarballs/xgc2-ui-react-0.18.19.tgz",
+      "lockedVersion": "0.18.19",
+      "installedVersion": "0.18.19",
+      "lockIntegrity": "sha512-N9cnwVvLjPd31lRF0ZtWUl8igJBGRewRrpPXyR7acoMp/kMLKrAWF3ODvcGkpcPmpDm3XFQZDYzvhYceNWlf4A==",
+      "installedFilesSha256": "7177fc0c9ebecf2f6442c47302a4b9e0e694022085b839c644873d5b2eda0078"
+    },
+    "@xgc2/ui-policy": {
+      "specifier": "file:ui-tarballs/xgc2-ui-policy-0.18.19.tgz",
+      "lockedVersion": "0.18.19",
+      "installedVersion": "0.18.19",
+      "lockIntegrity": "sha512-knhkLKAVEzr9ITnrNBc27I2Ha0IqEU1faAe5WawdQZiKyN0w/BCWTyInL8n1Ri7zbbP4HZFxx7R2JtWg30S5GA==",
+      "installedFilesSha256": "490e22c65db30b399ec54b410a96cf24c24485e393c3d51fadfb0f8eada93658"
+    },
+    "react": {
+      "specifier": "19.2.1",
+      "lockedVersion": "19.2.1",
+      "installedVersion": "19.2.1",
+      "lockIntegrity": "sha512-DGrYcCWK7tvYMnWh79yrPHt+vdx9tY+1gPZa7nJQtO/p8bLTDaHp4dzwEhQB7pZ4Xe3ok4XKuEPrVuc+wlpkmw==",
+      "installedFilesSha256": "d878baf67ff0109294a99cb20d71b4f28b9e13b3b89e9822360c29f338db3fea"
+    },
+    "react-dom": {
+      "specifier": "19.2.1",
+      "lockedVersion": "19.2.1",
+      "installedVersion": "19.2.1",
+      "lockIntegrity": "sha512-ibrK8llX2a4eOskq1mXKu/TGZj9qzomO+sNfO98M6d9zIPOEhlBkMkBUBLd1vgS0gQsLDBzA+8jJBVXDnfHmJg==",
+      "installedFilesSha256": "888c10559631f984925da2c11a8684d53b41f5194516199ab33a6051de7d55a4"
+    }
+  },
+  "artifacts": [
+    {
+      "path": "internal/mediaedge/player/player.css",
+      "sha256": "78066deacee0e0fe43391c3dc200e09c3aaf6745af898b2fa7b6c20d261f4145"
+    },
+    {
+      "path": "internal/mediaedge/player/player.js",
+      "sha256": "4d0775095289ed9d00d7abaefcc70e2cf58b15f9104cb1c7ef02b04e0f2984bb"
+    }
+  ]
+}
